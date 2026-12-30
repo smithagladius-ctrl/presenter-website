@@ -83,3 +83,5 @@ footer{margin-top:90px;border-top:1px solid var(--line);padding:40px 24px;text-a
 }
 @media(max-width:560px){.grid,form{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:1fr 1fr;margin-inline:16px}.nav>.btn{display:none}form{padding:20px}.feature{aspect-ratio:4/5}.cap{left:18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.reel{container-type:inline-size}.reel iframe{height:calc(125cqw + 54px)}
