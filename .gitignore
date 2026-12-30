@@ -1,0 +1,5 @@
+node_modules/
+enquiries/
+.vercel/
+.env*
+.DS_Store
